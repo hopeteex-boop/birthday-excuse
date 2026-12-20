@@ -22,6 +22,7 @@ def validate(line: str) -> None:
     assert "remembered" in line, "the excuse needs the remembering"
     assert "washed my hands" in line, "the evidence must be destroyed"
     assert "3 a.m." in line, "the 3 a.m. remembering is the alibi"
+    assert "responsible adult" in line, "the self-own is the punchline, keep it"
     assert len(line) <= MAX_CHARS, f"line exceeds {MAX_CHARS} characters"
 
 
